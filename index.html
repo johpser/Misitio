@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Johpser Alejandro</title>
+
+  <!-- ✅ Mejora SEO: Meta descripción añadida -->
+  <meta name="description" content="Johpser Alejandro - Diseñador Web Front-End. Desarrollo sitios modernos, responsivos y optimizados.">
+
+  <!-- ✅ Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ✅ Tipografías de Google -->
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Kanit:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Courgette&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+  </style>
+
+  <!-- ⚠️ Ruta del CSS corregida si el archivo está en /css y este HTML está en la raíz -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+        
+        <!-- ✅ Agregado botón responsive para menú móvil -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav justify-content-center w-100">
+            <li class="nav-item"><a class="nav-link" href="#">HOME</a></li>
+            <li class="nav-item"><a class="nav-link" href="paginas/sobremi.html">SOBRE MI</a></li>
+            <li class="nav-item"><a class="nav-link" href="paginas/proyectos.html">SERVICIOS</a></li>
+            <li class="nav-item"><a class="nav-link" href="paginas/contacto.html">CONTACTO</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+    <section class="perfil">
+      <div class="perfil-img">
+        <!-- ✅ alt mejorado para accesibilidad -->
+        <img src="archivos/fotomia1.jpg" alt="Foto de perfil de Johpser Alejandro">
+      </div>
+
+      <div class="perfil-info">
+        <div class="perfil-titulo">
+          <h1>Diseñador Web Front-End</h1>
+        </div>
+
+        <div class="perfil-subtitulo">
+          <!-- ❌ Corregido cierre de etiqueta incorrecto: </p> → </h2> -->
+          <h2>Transformo ideas en páginas modernas y responsivas.</h2>
+        </div>
+
+        <div class="perfil-descripcion">
+          <p>Especializado en HTML, CSS, JavaScript y Bootstrap, desarrollo páginas web responsivas y optimizadas que se adaptan a cualquier dispositivo.
+          Me enfoco en ofrecer diseños atractivos y fáciles de usar para mejorar la experiencia del usuario.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="botonesindex">
+    <a href="/paginas/proyectos.html" class="boton1">VER PROYECTOS</a>
+    <a href="https://api.whatsapp.com/send/?phone=51981433764&text=Hola+buen+d%C3%ADa%2C+deseo+obtener+mas+informaci%C3%B3n.&type=phone_number&app_absent=0" class="boton2" target="_blank">CONTACTAR</a>
+  </div>
+
+  <!-- ✅ Solo un script de Bootstrap, con integrity y crossorigin -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" 
+          integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" 
+          crossorigin="anonymous"></script>
+</body>
+</html>

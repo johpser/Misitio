@@ -1,0 +1,328 @@
+/* 
+   ESTILOS GENERALES (para todo el sitio)
+*/
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Montaga", serif;
+  background-image: url(/archivos/FONDO2.png);
+  background-size: cover;         
+  background-position: center;    
+  background-repeat: no-repeat;   
+  background-attachment: fixed;   
+  height: 100vh;                  
+  margin: 0;                      
+  color: #222;
+  padding-top: 80px; /* 🔹 Evita que el contenido quede debajo del navbar */
+}
+
+/* Contenedor central para bloquear ancho máximo */
+.contenedor {
+  max-width: 1200px;
+  margin: 0 auto; 
+  padding: 20px;
+  width: 100%;
+}
+
+.navbar {
+  border-bottom: 3px solid #050505;
+  font-weight: lighter;
+  position: fixed;       /* 🔹 Mantiene el navbar visible al hacer scroll */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;         /* 🔹 Asegura que quede sobre el contenido */
+  background-color: #ffffff52; /* 🔹 Fondo blanco para que no sea transparente */
+}
+
+.navbar-nav .nav-link {
+  color: #222 !important;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #28a745 !important;
+}
+
+.perfil {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 40px;
+  align-items: center;
+  justify-items: center;
+  padding: 40px 0;
+}
+
+.perfil-img img {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #28a745;
+}
+
+.perfil-img h2 {
+  margin-top: 10px;
+  text-align: center;
+  font-family: "Courgette", cursive;
+}
+
+.perfil-img p {
+  margin-top: 10px;
+  text-align: center;
+  font-family: "Courgette", cursive;
+  font-size: 1.5rem;
+}
+
+.perfil-info h1 {
+  color: #333;
+  font-size: 3rem;
+  margin-bottom: 10px;
+  font-family: "Courgette", cursive;
+  
+}
+
+.perfilinfo2 h1{
+margin-top: -100px;
+}
+
+
+
+.perfil-info h2 {
+  font-weight: normal;
+  color: #28a745;
+  line-height: 1.5;
+  font-family: "Courgette", cursive;
+}
+
+.perfil-info p {
+  font-size: 1.5rem;
+  font-family: "Montaga", serif;
+  color: #555;
+  text-align: justify;
+}
+
+.botonesindex {
+  text-align: center;
+  margin-top: -50px;
+}
+
+.boton1 {
+  background-color: #4CAF50;
+  color: #fff;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 4px 6px rgba(0, 0, 0, 0.3);
+  transition: all 0.2s ease;
+}
+
+.boton2 {
+  background: transparent;
+  color: #28a745;
+  border: 2px solid #28a745;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 30px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  margin-left: 50px;
+}
+
+.boton1:hover {
+  background-color: #43A047;
+  transform: translateY(-1px); 
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 6px 8px rgba(0, 0, 0, 0.35);
+}
+
+.boton1:active {
+  background-color: #388E3C;
+  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.4);
+  transform: translateY(2px);
+}
+
+.boton2:hover {
+  background-color: #28a745; 
+  color: #fff; 
+  transform: translateY(-2px); 
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.35);
+}
+
+.boton2:active {
+  transform: translateY(1px); 
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* SOBRE MI */
+.infoh1 h1 {
+  color: #333;
+  font-size: 2rem;
+  margin: -40px 0px 0px 440px;
+  font-family: "Courgette", cursive;
+}
+
+.contenedor1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin: 40px auto;
+  width: 100%;
+  max-width: 800px;
+  margin-left: 250px;
+}
+
+.contenedor1 div {
+  text-align: center;
+}
+
+.contenedor1 img {
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.contenedor1 img:hover {
+  transform: scale(1.1);
+}
+
+.contenedor1 h2 {
+  font-size: 1.1rem;
+  margin-top: 10px;
+  color: #222;
+  font-weight: 600;
+}
+
+.infoh2 h1 {
+  color: #333;
+  font-size: 2rem;
+  margin: 60px 0px 0px 470px;
+  font-family: "Courgette", cursive;
+}
+
+.contenedor2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin: 40px auto;
+  width: 100%;
+  max-width: 800px;
+  margin-left: 250px;
+  background-color: rgba(240, 248, 255, 0.573);
+  border-radius: 50px;
+  border: 2px solid #28a745;
+  box-shadow: 0 0 30px rgba(191, 236, 240, 0.7);
+}
+
+.contenedor2 img {
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.contenedor2 img:hover {
+  transform: scale(1.1);
+}
+
+.infoh3 h1 {
+  color: #333;
+  font-size: 2rem;
+  margin: 60px 0px 0px 530px;
+  font-family: "Courgette", cursive;
+}
+
+.contenedor3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;           
+  margin: 40px auto;
+  width: 100%;
+  max-width: 800px;
+  margin-left: 250px;
+  background-color: rgba(240, 248, 255, 0.573);
+  border-radius: 50px;
+  border: 2px solid #28a745;
+  box-shadow: 0 0 30px rgba(191, 236, 240, 0.7);
+  height: 180px;
+}
+
+.contenedor3 img {
+  width: 300px;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.contenedor3 img:hover {
+  transform: scale(1.1);
+}
+
+.contenedorform {
+  margin-top: -130px;
+  margin-left: 200px;
+}
+
+.forminfo {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+form {
+  width: 100%;
+}
+
+label {
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 3px solid #28a745;
+  border-radius: 24px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  font-size: 1rem;
+  resize: none;
+}
+
+input[type="submit"] {
+  background-color: #28a745;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.35);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 24px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 50%;
+  display: block;
+  margin: 20px auto;
+}
+
+input[type="submit"]:hover {
+  transform: translateY(1px);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
